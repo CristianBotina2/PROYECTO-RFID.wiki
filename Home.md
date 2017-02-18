@@ -10,3 +10,5 @@ Requerimientos del proyecto:
  2- Alarma sonora o visual.
 
  3- Sistema de visualización parqueadero ocupado o no.
+
+ 4- Teclado de para el ingreso de una TAG.
