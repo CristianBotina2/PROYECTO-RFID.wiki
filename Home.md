@@ -6,7 +6,7 @@ El problema que se busca mitigar con el desarrollo de este proyecto, es el robo 
 Requerimientos del proyecto:
 
  1- Censado de la bicicleta (Lector RFID)
- ![periferico](https://www.dropbox.com/home/digital%202?preview=perifericos.png)
+ ![Texto alternativo a la imagen](https://www.dropbox.com/home/digital%202?preview=perifericos.png)
  2- Alarma sonora o visual.
 
  3- Sistema de visualización parqueadero ocupado o no.
